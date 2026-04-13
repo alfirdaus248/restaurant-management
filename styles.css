@@ -1,0 +1,186 @@
+/* Global Styles */
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f4f4;
+    margin: 0;
+    padding: 20px;
+    text-align: center;
+}
+
+h1, h2, h3, h4 {
+    margin: 20px 0;
+    color: #333;
+}
+
+.container {
+    width: 80%;
+    margin: 0 auto;
+    padding: 20px;
+    background-color: #fff;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+    border-radius: 8px;
+}
+
+.menu-info {
+    text-align: center;
+    margin: 20px 0;
+}
+
+.menu-info p {
+    font-size: 16px;
+    color: #333;
+}
+
+/* Table Styles */
+table {
+    width: 100%;
+    margin-top: 20px;
+    border-collapse: collapse;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1); /* Added subtle shadow for table */
+}
+
+table, th, td {
+    border: 2px solid #333; /* Darker and thicker border for more distinction */
+}
+
+th, td {
+    padding: 6px 8px; /* Reduced padding for smaller cells */
+    text-align: center;
+}
+
+th {
+    background-color: #f4f4f4;
+    color: #555;
+    font-weight: bold;
+    font-size: 16px;
+}
+
+td {
+    background-color: #fff;
+    color: #333;
+    font-size: 16px; /* Increased font size for data inside table cells */
+}
+
+tr:nth-child(even) td {
+    background-color: #f9f9f9; /* Alternating row colors for better readability */
+}
+
+tr:hover td {
+    background-color: #e9e9e9; /* Highlight row on hover */
+}
+
+/* Link Styles */
+a {
+    color: #4CAF50;
+    text-decoration: none;
+    font-size: 14px;
+}
+
+a:hover {
+    text-decoration: underline;
+    color: #45a049;
+}
+
+/* Input Styles */
+input[type="submit"], input[type="reset"], input[type="button"], input[type="text"], input[type="password"], input[type="number"], input[type="email"], input[type="search"], input[type="tel"], input[type="url"], textarea, select {
+    padding: 8px;
+    font-size: 14px;
+    border-radius: 4px;
+    border: 1px solid #ddd;
+    margin: 6px 0;
+    width: 220px;
+    box-sizing: border-box;
+}
+
+input[type="submit"], input[type="reset"], input[type="button"] {
+    cursor: pointer;
+    background-color: #4CAF50;
+    color: white;
+    border: none;
+    transition: background-color 0.3s ease;
+    font-size: 14px;
+}
+
+input[type="submit"]:hover, input[type="reset"]:hover, input[type="button"]:hover {
+    background-color: #45a049;
+}
+
+input[type="submit"]:disabled, input[type="reset"]:disabled, input[type="button"]:disabled {
+    background-color: #e0e0e0;
+    color: #b3b3b3;
+    cursor: not-allowed;
+    border: 1px solid #ccc;
+}
+
+/* Disabled Inputs */
+input:disabled, textarea:disabled, select:disabled {
+    background-color: #f7f7f7;
+    color: #b3b3b3;
+    border: 1px solid #ddd;
+    cursor: not-allowed;
+}
+
+/* Textarea Styling */
+textarea {
+    resize: vertical;
+    height: 80px;
+}
+
+/* Select Dropdown */
+select {
+    background-color: #fff;
+    padding: 8px;
+    border-radius: 4px;
+    border: 1px solid #ddd;
+    font-size: 14px;
+    width: 240px;
+}
+
+/* Disabled Button Styles */
+input[type="submit"]:disabled, input[type="reset"]:disabled, input[type="button"]:disabled {
+    background-color: #e0e0e0;
+    color: #b3b3b3;
+    cursor: not-allowed;
+    border: 1px solid #ccc;
+}
+
+/* Form Styling */
+form {
+    display: inline-block;
+    margin-top: 15px;
+    padding: 10px;
+    background-color: #fff;
+    border-radius: 8px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+}
+
+/* Flexbox for Layout */
+.flex-container {
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+}
+
+.flex-item {
+    flex: 1;
+    margin: 10px;
+}
+
+/* Additional UI Enhancements */
+.alert {
+    padding: 20px;
+    margin-bottom: 20px;
+    color: white;
+    background-color: #4CAF50;
+    border-radius: 5px;
+}
+
+.alert-error {
+    background-color: #f44336;
+}
+
+/* Hover Effects for Forms and Buttons */
+input[type="submit"]:hover, input[type="button"]:hover, .form-container form:hover {
+    transform: scale(1.05);
+    transition: transform 0.3s ease;
+}
